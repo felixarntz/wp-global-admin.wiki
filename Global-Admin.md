@@ -1,4 +1,4 @@
-The Global Administration panel offered by the plugin allows to access areas of WordPress that apply to the entire setup - in other words, that affect all networks and all sites. It can be used to manage, create and delete networks (when using the WP Multi Network plugin), manage the list of users regardless of the network they belong to or edit global settings.
+The Global Administration panel offered by the plugin allows to access areas of WordPress that apply to the entire setup - in other words, that affect all networks and all sites. It can be used to manage, create and delete networks (when using the WP Multi Network plugin), manage the list of users regardless of the network they belong to or edit global settings. At some point, it might also be used to manage themes and plugins, for example to globally activate plugins ("Goodbye, must-use plugins?").
 
 The Global Administration panel is only available for users that have the role "global admin". It is not accessible to regular admins or super admins.
 
