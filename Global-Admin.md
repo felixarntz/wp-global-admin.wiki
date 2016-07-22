@@ -2,10 +2,8 @@ The Global Administration panel offered by the plugin allows to access areas of 
 
 The Global Administration panel is only available for users that have the role "global admin". It is not accessible to regular admins or super admins.
 
-Note that the Global Administration panel is only exposed when there exists at least one global admin. Otherwise all areas that would be moved to the Global Administration panel will remain in the Network Administration panel as they used to be.
+Note that the Global Administration panel is hidden by default. To expose it, the user needs to follow a similar process like when creating a network of sites. A constant `WP_ALLOW_MULTINETWORK` needs to be defined in the `wp-config.php` and set to true. This will enable a new menu item "Global Setup" in the network admin panel. Follow the instructions to enable the global admin panel and set up the multinetwork.
 
-To make a user the global admin, you need to log in as the user you would like to promote and create a new network. This will trigger the user to become a global admin if there hasn't been one declared before. The reason it works like this is that if you only have one network (a regular Multisite), the Global Administration panel would be overkill - it is only useful for Multinetwork setups. If you have an existing setup and do not want to create an additional network, you can also define the global admins programmatically. Fill a global variable called `$global_admins` with an array of the login names of the users that should be considered global admins.
-
-After you have your first global admin user, that user will be able to promote other users as well if necessary (currently not yet implemented).
+The user with the email address specified in the setup process (or the current user if email is not associated with a user) will be the initial global admin. Further global administrators can be promoted in the Users screen inside the global admin panel (currently not yet implemented). Alternatively, you can also define the global admins programmatically. Fill a global variable called `$global_admins` with an array of the login names of the users that should be considered global admins.
 
 Note that a global admin will automatically be granted all capabilities and will be able to control all networks and all sites.
