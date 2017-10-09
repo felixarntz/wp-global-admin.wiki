@@ -1,3 +1,1 @@
 The settings screen in the Global Administration panel is used to manage settings that affect all sites and networks. The plugin introduces a new kind of options which are stored in a new database table `$wpdb->global_options`. It also provides handy functions to work with global transients.
-
-The settings screen is currently empty as it will need some thought what kind of settings should be managed globally.
